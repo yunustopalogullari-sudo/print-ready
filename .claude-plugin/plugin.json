@@ -1,0 +1,14 @@
+{
+  "name": "print-ready",
+  "version": "0.1.0",
+  "description": "Check and fix PDFs and images before they go to a print shop: page size and bleed, image resolution, CMYK/RGB, embedded fonts, safe zone and ink coverage, measured instead of guessed.",
+  "author": {
+    "name": "Yunus Emre Topaloğulları",
+    "url": "https://github.com/yunustopalogullari-sudo"
+  },
+  "homepage": "https://github.com/yunustopalogullari-sudo/print-ready",
+  "repository": "https://github.com/yunustopalogullari-sudo/print-ready",
+  "license": "MIT",
+  "keywords": ["print", "prepress", "preflight", "pdf", "bleed", "cmyk", "dpi", "fonts", "flyer", "poster", "banner",
+    "druckdaten", "beschnitt", "agent-skill", "claude-code"]
+}
