@@ -1,12 +1,26 @@
 # print-ready
 
-**Your print shop rejected the PDF: no bleed, images too low, RGB instead of CMYK, fonts not embedded. This tells you
-exactly what is wrong, in millimetres and dpi, and repairs what can be repaired.**
+**Checks PDFs and images before they go to a print shop, fixes what is mechanical and shows you the cut line.**
+
+[![Tests](https://github.com/yunustopalogullari-sudo/print-ready/actions/workflows/test.yml/badge.svg)](https://github.com/yunustopalogullari-sudo/print-ready/actions/workflows/test.yml)
+[![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue)](LICENSE)
+![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)
+
+![Terminal output: check reports no bleed and a 192 dpi image; after fix the bleed passes and the image still fails](docs/demo.svg)
+
+Real output, trimmed: a test flyer without bleed and with one small image.
+
+![A flyer preview with a magenta cut line, red tinted bleed and a blue dashed safe zone](docs/preview.png)
+
+`preview` of the same flyer after the fix: the magenta line is the cut, the red tint is bleed that gets cut away, and the
+blue dashes mark the 3 mm safe zone.
+
+Your print shop rejected the PDF: no bleed, images too low, RGB instead of CMYK, fonts not embedded. `print-ready` tells
+you what is wrong, in millimetres and dpi, and repairs what can be repaired.
 
 Flyers, menus, posters and stickers now often come out of AI tools, HTML exports and coding agents. They look right on
 screen and fail at the printer. `print-ready` is a skill for AI agents (Claude Code, or any agent that reads `SKILL.md`)
-and also a plain command-line tool. It measures the file, fixes the mechanical problems, and draws a preview with the cut
-line on it. It runs on your computer and makes no network calls.
+and also a plain command-line tool. It runs on your computer and makes no network calls.
 
 ## Example
 
@@ -243,6 +257,8 @@ The most useful reports:
 - **A print shop's specification** the options cannot express, with a link to the public data sheet.
 
 Tests build their own PDFs and need no fixtures: `python3 -m unittest discover -s tests -v`. Please add one for every fix.
+More in [CONTRIBUTING.md](CONTRIBUTING.md). Changes are listed in [CHANGELOG.md](CHANGELOG.md); report security problems
+as described in [SECURITY.md](SECURITY.md).
 
 ## Licence
 

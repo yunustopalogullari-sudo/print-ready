@@ -1,0 +1,29 @@
+name: Print shop specification
+description: A published specification, or one the options cannot express
+title: "Spec: "
+body:
+  - type: input
+    id: source
+    attributes:
+      label: Link to the public data sheet
+      description: Only published specifications.
+    validations:
+      required: true
+  - type: textarea
+    id: spec
+    attributes:
+      label: What it requires
+      description: Finished size, bleed, resolution, colour, safe zone, ink limit.
+    validations:
+      required: true
+  - type: textarea
+    id: gap
+    attributes:
+      label: What the options cannot express
+      description: Leave empty if it only needs to be written down as an example.
+  - type: textarea
+    id: command
+    attributes:
+      label: Command you would use
+      description: If you have tried one.
+      render: sh

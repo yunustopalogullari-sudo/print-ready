@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="668" viewBox="0 0 900 668" role="img" aria-label="print-ready check and fix output for a test flyer">
+<rect width="900" height="668" rx="12" fill="#14171f"/>
+<circle cx="24" cy="22" r="6" fill="#ff5f57"/><circle cx="44" cy="22" r="6" fill="#febc2e"/><circle cx="64" cy="22" r="6" fill="#28c840"/>
+<g font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14.5" fill="#d6dae3">
+<text x="30" y="66"><tspan fill="#7aa2ff">$&#160;</tspan><tspan fill="#ffffff" font-weight="bold">preflight.py&#160;check&#160;flyer.pdf&#160;--size&#160;A5</tspan></text>
+<text x="30" y="87">print-ready&#160;check:&#160;flyer.pdf</text>
+<text x="30" y="108">&#160;&#160;target:&#160;148&#160;x&#160;210&#160;mm,&#160;bleed&#160;3&#160;mm,&#160;images&#160;&gt;=&#160;300&#160;dpi,&#160;safe&#160;zone&#160;3&#160;mm,&#160;colour&#160;any</text>
+<text x="30" y="150">&#160;&#160;<tspan fill="#ff6b6b" font-weight="bold">FAIL</tspan>&#160;&#160;&#160;&#160;Page&#160;size&#160;and&#160;bleed:&#160;148&#160;x&#160;210&#160;mm,&#160;no&#160;bleed</text>
+<text x="30" y="171">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;The&#160;page&#160;ends&#160;exactly&#160;where&#160;the&#160;paper&#160;is&#160;cut,&#160;so&#160;the&#160;smallest&#160;cutting&#160;error</text>
+<text x="30" y="192">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;leaves&#160;a&#160;white&#160;edge.</text>
+<text x="30" y="213">&#160;&#160;<tspan fill="#ff6b6b" font-weight="bold">FAIL</tspan>&#160;&#160;&#160;&#160;Image&#160;resolution:&#160;lowest&#160;192&#160;dpi,&#160;1&#160;of&#160;2&#160;images&#160;below&#160;300</text>
+<text x="30" y="234">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;These&#160;images&#160;will&#160;look&#160;soft&#160;or&#160;pixelated&#160;in&#160;print.&#160;page&#160;1:&#160;240x240&#160;px&#160;at&#160;31.7&#160;x</text>
+<text x="30" y="255">&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;31.7&#160;mm&#160;=&#160;192&#160;dpi.</text>
+<text x="30" y="276">&#160;&#160;<tspan fill="#f2c14e" font-weight="bold">WARN</tspan>&#160;&#160;&#160;&#160;Colour:&#160;images&#160;RGB&#160;2;&#160;vector/text&#160;CMYK</text>
+<text x="30" y="297">&#160;&#160;<tspan fill="#5fd38d" font-weight="bold">PASS</tspan>&#160;&#160;&#160;&#160;Fonts:&#160;1&#160;used,&#160;all&#160;embedded</text>
+<text x="30" y="318">&#160;&#160;<tspan fill="#5fd38d" font-weight="bold">PASS</tspan>&#160;&#160;&#160;&#160;Safe&#160;zone&#160;for&#160;text&#160;(best&#160;effort):&#160;5&#160;text&#160;runs&#160;checked</text>
+<text x="30" y="339">&#160;&#160;<tspan fill="#5fd38d" font-weight="bold">PASS</tspan>&#160;&#160;&#160;&#160;Total&#160;ink&#160;coverage:&#160;max&#160;286&#160;%,&#160;0.0&#160;%&#160;of&#160;the&#160;area&#160;above&#160;300&#160;%</text>
+<text x="30" y="360">&#160;&#160;Verdict:&#160;<tspan fill="#ff6b6b" font-weight="bold">FAIL</tspan>&#160;(2&#160;<tspan fill="#ff6b6b" font-weight="bold">FAIL</tspan>,&#160;1&#160;<tspan fill="#f2c14e" font-weight="bold">WARN</tspan>,&#160;3&#160;<tspan fill="#5fd38d" font-weight="bold">PASS</tspan>,&#160;1&#160;INFO)</text>
+<text x="30" y="402"><tspan fill="#7aa2ff">$&#160;</tspan><tspan fill="#ffffff" font-weight="bold">preflight.py&#160;fix&#160;flyer.pdf&#160;-o&#160;flyer-print.pdf&#160;--size&#160;A5&#160;--add-bleed&#160;mirror</tspan></text>
+<text x="30" y="423">&#160;&#160;before&#160;-&gt;&#160;after</text>
+<text x="30" y="444">&#160;&#160;<tspan fill="#ff6b6b" font-weight="bold">FAIL</tspan>&#160;&#160;&#160;&#160;-&gt;&#160;<tspan fill="#5fd38d" font-weight="bold">PASS</tspan>&#160;&#160;&#160;&#160;Page&#160;size&#160;and&#160;bleed:&#160;trim&#160;148&#160;x&#160;210&#160;mm,&#160;bleed&#160;3&#160;mm</text>
+<text x="30" y="465">&#160;&#160;<tspan fill="#ff6b6b" font-weight="bold">FAIL</tspan>&#160;&#160;&#160;&#160;-&gt;&#160;<tspan fill="#ff6b6b" font-weight="bold">FAIL</tspan>&#160;&#160;&#160;&#160;Image&#160;resolution:&#160;lowest&#160;192&#160;dpi,&#160;1&#160;of&#160;6&#160;images&#160;below&#160;300</text>
+<text x="30" y="486">&#160;&#160;<tspan fill="#f2c14e" font-weight="bold">WARN</tspan>&#160;&#160;&#160;&#160;-&gt;&#160;<tspan fill="#f2c14e" font-weight="bold">WARN</tspan>&#160;&#160;&#160;&#160;Colour:&#160;images&#160;RGB&#160;6;&#160;vector/text&#160;CMYK</text>
+<text x="30" y="507">&#160;&#160;<tspan fill="#5fd38d" font-weight="bold">PASS</tspan>&#160;&#160;&#160;&#160;-&gt;&#160;<tspan fill="#5fd38d" font-weight="bold">PASS</tspan>&#160;&#160;&#160;&#160;Fonts:&#160;1&#160;used,&#160;all&#160;embedded</text>
+<text x="30" y="528">&#160;&#160;<tspan fill="#5fd38d" font-weight="bold">PASS</tspan>&#160;&#160;&#160;&#160;-&gt;&#160;<tspan fill="#5fd38d" font-weight="bold">PASS</tspan>&#160;&#160;&#160;&#160;Safe&#160;zone&#160;for&#160;text&#160;(best&#160;effort):&#160;5&#160;text&#160;runs&#160;checked</text>
+<text x="30" y="549">&#160;&#160;-&#160;&#160;&#160;&#160;&#160;&#160;&#160;-&gt;&#160;<tspan fill="#5fd38d" font-weight="bold">PASS</tspan>&#160;&#160;&#160;&#160;Artwork&#160;reaches&#160;into&#160;the&#160;bleed:&#160;no&#160;white&#160;gaps&#160;at&#160;the&#160;edges</text>
+<text x="30" y="570">&#160;&#160;-&#160;&#160;&#160;&#160;&#160;&#160;&#160;-&gt;&#160;<tspan fill="#5fd38d" font-weight="bold">PASS</tspan>&#160;&#160;&#160;&#160;Second&#160;renderer:&#160;poppler&#160;and&#160;macos&#160;agree</text>
+<text x="30" y="591">&#160;&#160;-&#160;&#160;&#160;&#160;&#160;&#160;&#160;-&gt;&#160;<tspan fill="#5fd38d" font-weight="bold">PASS</tspan>&#160;&#160;&#160;&#160;Compared&#160;with&#160;the&#160;original:&#160;nothing&#160;disappeared</text>
+<text x="30" y="633">&#160;&#160;Verdict:&#160;<tspan fill="#ff6b6b" font-weight="bold">FAIL</tspan>&#160;-&gt;&#160;<tspan fill="#ff6b6b" font-weight="bold">FAIL</tspan>.&#160;Now&#160;run&#160;preview&#160;and&#160;look&#160;at&#160;the&#160;result.</text>
+</g></svg>
